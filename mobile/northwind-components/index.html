@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#38BDF8">
+<title>Northwind Components</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+
+<h1>Components</h1>
+<p class="muted">Controls, states and spacing — one reference screen.</p>
+<div class="chips" id="filters">
+  <button class="chip" data-cat="all" aria-pressed="true" type="button">All</button>
+  <button class="chip" data-cat="forms" aria-pressed="false" type="button">Forms</button>
+  <button class="chip" data-cat="data" aria-pressed="false" type="button">Data</button>
+  <button class="chip" data-cat="status" aria-pressed="false" type="button">Status</button>
+</div>
+<div class="grid">
+  <div class="card comp" data-cat="forms"><strong>Buttons</strong><br><br><button class="btn" type="button" style="width:100%">Primary</button><br><br><button class="btn btn-ghost" type="button" style="width:100%">Quiet</button></div>
+  <div class="card comp" data-cat="status"><strong>Status</strong><br><br><span class="badge">Active</span> <span class="badge-soft" style="display:inline-block;font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;border:1px solid var(--border)">Pending</span><div class="bar"><div style="width:68%"></div></div><small class="muted">Onboarding 68%</small></div>
+  <div class="card comp" data-cat="data"><strong>List rows</strong><div class="row-item"><span>First row<br><small class="muted">with a subtitle</small></span></div><div class="row-item"><span>Second row</span><span class="badge">New</span></div></div>
+  <div class="card comp" data-cat="data"><strong>Numbers</strong><div class="stat"><strong>48</strong><br><small class="muted">Documented controls</small></div></div>
+</div>
+<div class="card"><strong>Empty state</strong><p class="muted">Retired controls are listed here when a version removes one — nothing is silently deleted.</p></div>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

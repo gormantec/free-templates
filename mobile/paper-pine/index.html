@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>Paper and Pine</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+
+<h1>Paper and Pine</h1>
+<p class="muted">A quarterly journal of craft and place · Issue 14 · Winter</p>
+<hr>
+<div class="cover"></div>
+<h2>Inside this issue</h2>
+<div class="card">
+  <div class="row-item"><span><strong>The last charcoal burners of the valley</strong><br><small class="muted">Words and photographs by Ana Serra</small></span><span class="badge-soft page">p.12</span></div>
+  <div class="row-item"><span><strong>Letterpress in a railway arch</strong><br><small class="muted">Studio visit, Hackney</small></span><span class="badge-soft page">p.34</span></div>
+  <div class="row-item"><span><strong>What the tide keeps: a shoreline ledger</strong><br><small class="muted">Field notes</small></span><span class="badge-soft page">p.51</span></div>
+</div>
+<form id="sub-form">
+  <label for="email">Email for the spring issue</label>
+  <input id="email" type="email" required placeholder="you@example.com">
+  <div class="row"><button class="btn" type="submit" style="flex:1">Subscribe — $24/year</button></div>
+</form>
+<p id="sub-done" class="muted" hidden>Thank you — the spring issue letter is on its way to <span id="sub-email"></span>.</p>
+<p class="muted" style="text-align:center;font-size:13px">9 stories · 14 contributors · 96 pages</p>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

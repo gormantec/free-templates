@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember and Oak — Cafe</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav"><strong>Ember &amp; Oak</strong><nav><a href="#menu">Menu</a><a href="#hours">Hours</a><a href="#book">Book a table</a></nav></header>
+<section class="hero">
+  <h1>Slow mornings, wood-fired lunches.</h1>
+  <p>A small cafe by the harbour. Everything baked in-house, nothing rushed.</p>
+  <a class="btn" href="#book">Book a table</a>
+</section>
+<section id="menu" class="wrap">
+  <h2>Today at the counter</h2>
+  <div class="grid">
+    <div class="card"><strong>Cardamom bun</strong><p class="muted">Baked at 7am · $4.50</p></div>
+    <div class="card"><strong>Harbour soup</strong><p class="muted">Whatever the boats brought in · $12</p></div>
+    <div class="card"><strong>Wood-fired flatbread</strong><p class="muted">Seasonal toppings · $14</p></div>
+  </div>
+</section>
+<section id="hours" class="wrap">
+  <div class="card"><strong>Hours</strong><p>Wednesday – Sunday · 8am – 4pm<br>Kitchen closes 30 minutes before we do.</p></div>
+</section>
+<section id="book" class="wrap">
+  <h2>Book a table</h2>
+  <form id="book-form" class="card">
+    <label for="name">Your name</label><input id="name" required>
+    <label for="when">When</label><input id="when" type="datetime-local" required>
+    <button class="btn" type="submit" style="width:100%">Request table</button>
+    <p id="book-done" class="muted" hidden>Thanks — we will call to confirm within the hour.</p>
+  </form>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

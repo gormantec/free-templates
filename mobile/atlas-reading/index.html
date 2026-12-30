@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#B45309">
+<title>Atlas Reading Circle</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+
+<h1>Atlas Reading Circle</h1>
+<p class="muted">Twelve readers, one book a month since 2019. We meet on the last Sunday.</p>
+<div class="row" style="margin-top:12px"><div class="avatar">AR</div><p class="muted" style="font-size:13px;margin:0">Hosted by Priya Nair · Library meeting room B</p></div>
+<h2>Recently read</h2>
+<div class="shelf">
+  <div class="book"><div class="cover c1"></div><small>The Salt Road</small></div>
+  <div class="book"><div class="cover c2"></div><small>Wintering</small></div>
+  <div class="book"><div class="cover c3"></div><small>A Field Guide</small></div>
+</div>
+<div class="card">
+  <strong>This month</strong>
+  <h3 style="margin:8px 0 4px">The Orchard Keeper</h3>
+  <p>A novel about grafted trees and second chances. 312 pages — plenty of time before the last Sunday.</p>
+  <button id="request" class="btn" type="button" style="width:100%">Request this book</button>
+  <p id="req-note" class="muted" hidden>Requested — Priya will bring your copy next Sunday.</p>
+</div>
+<div class="stats"><div><strong>84</strong><br><small class="muted">Books read</small></div><div><strong>31</strong><br><small class="muted">Reviews</small></div><div><strong>12</strong><br><small class="muted">Members</small></div></div>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

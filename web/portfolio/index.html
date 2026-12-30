@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>June Park — Illustrator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav"><strong class="logo">June Park</strong><nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<section id="work" class="wrap">
+  <h1>Illustration for books, magazines and brave small brands.</h1>
+  <div class="grid">
+    <figure><div class="tile t1"></div><figcaption>Night market — ink and gouache, 2026</figcaption></figure>
+    <figure><div class="tile t2"></div><figcaption>Tram lines — risograph, 2025</figcaption></figure>
+    <figure><div class="tile t3"></div><figcaption>Harbour winter — watercolour, 2025</figcaption></figure>
+    <figure><div class="tile t4"></div><figcaption>Signal boxes — ink, 2024</figcaption></figure>
+  </div>
+</section>
+<section id="about" class="wrap"><h2>About</h2><p>I draw cities at night and the people who keep them running. Commissions booked a month out; prints ship worldwide.</p></section>
+<section id="contact" class="wrap">
+  <h2>Start a project</h2>
+  <form id="contact-form" class="card">
+    <label for="email">Email</label><input id="email" type="email" required>
+    <label for="kind">Kind of project</label>
+    <select id="kind"><option>Book cover</option><option>Poster</option><option>Brand identity</option><option>Something else</option></select>
+    <button class="btn" type="submit" style="width:100%">Send enquiry</button>
+    <p id="contact-done" class="muted" hidden>Thank you — I reply within two business days.</p>
+  </form>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

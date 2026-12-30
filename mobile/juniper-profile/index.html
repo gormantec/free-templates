@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1F7A4D">
+<title>Juniper Profile</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+
+<span class="badge-soft" style="display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px;border:1px solid var(--primary);color:var(--primary)">JUNIPER COLLECTIVE</span>
+<h1>Mara Ellison</h1>
+<p class="muted">Ceramicist · slipware and ash-glaze tableware, thrown in a converted barn studio.</p>
+<div class="photo"></div>
+<div class="card">
+  <div class="row"><div class="avatar">ME</div><div><strong>Mara Ellison</strong><br><small class="muted">Member since 2021 · Ships worldwide</small></div></div>
+  <div class="stats">
+    <div><strong>214</strong><br><small class="muted">Pieces</small></div>
+    <div><strong>9</strong><br><small class="muted">Collections</small></div>
+    <div><strong id="saves">1.2k</strong><br><small class="muted">Saves</small></div>
+  </div>
+  <div class="row"><button id="follow" class="btn" type="button" style="flex:1">Follow maker</button><button class="btn btn-ghost" type="button" style="flex:1" id="msg">Message</button></div>
+  <p id="follow-note" class="muted" hidden>Following — new pieces will appear in your feed.</p>
+</div>
+<div class="card">
+  <strong>Recent pieces</strong>
+  <div class="piece"><span>Ash-glaze breakfast set</span><span class="muted">Stoneware · $86</span></div>
+  <div class="piece"><span>Slipware serving bowls</span><span class="muted">Pair · $64</span></div>
+</div>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

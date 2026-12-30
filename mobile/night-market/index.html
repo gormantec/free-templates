@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#F59E0B">
+<title>Night Market News</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+
+<h1>Night Market</h1>
+<p class="muted">Food, film and music after dark — new dispatches every evening.</p>
+<div class="chips" id="filters">
+  <button class="chip" data-cat="all" aria-pressed="true" type="button">All</button>
+  <button class="chip" data-cat="food" aria-pressed="false" type="button">Food</button>
+  <button class="chip" data-cat="film" aria-pressed="false" type="button">Film</button>
+  <button class="chip" data-cat="music" aria-pressed="false" type="button">Music</button>
+</div>
+<div id="home-view">
+  <article class="card story" data-cat="food">
+    <div class="cover"></div>
+    <span class="badge">FOOD</span> <small class="muted">4 min read</small>
+    <h3>The 10pm noodle queue</h3>
+    <p>One stall, two tables, and a line that forms before the lanterns are lit.</p>
+    <button class="btn open" style="width:100%">Read the story</button>
+  </article>
+  <h2>Latest tonight</h2>
+  <div class="card">
+    <div class="story row-item" data-cat="film"><span>Open-air cinema returns to the square<br><small class="muted">Film · 20 min ago</small></span><span class="badge">New</span></div>
+    <div class="story row-item" data-cat="music"><span>The busker with the second-hand piano<br><small class="muted">Music · 1 hour ago</small></span></div>
+    <div class="story row-item" data-cat="food"><span>Chilli oil, ranked by the stallholders<br><small class="muted">Food · 3 hours ago</small></span></div>
+  </div>
+</div>
+<article id="story-view" class="card" hidden>
+  <button id="back" class="btn btn-ghost" type="button">← All stories</button>
+  <h2 id="story-title"></h2>
+  <p id="story-body"></p>
+</article>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>
